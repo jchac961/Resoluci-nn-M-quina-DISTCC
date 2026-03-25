@@ -1,0 +1,1 @@
+# Resoluci-nn-M-quina-DISTCC
